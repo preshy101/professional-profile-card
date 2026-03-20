@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 20px;
+}
+
+h1 {
+    color: #e82c07;
+}
+
+.card{ /*. this is for classes */
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 500px;
+    height: 700px;
+}
+img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+}
+#here-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 20px; 
+}
+#hero-image{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+    body{
+        background-color: #e0e0e0;
+    }
+    header{
+        flex-direction: column; 
+        gap: 10px;
+    }
+    nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .container{
+        grid-template-columns: 1fr; 
+    }
+    .gallery{
+        border: 1px solid #fd9595;
+        padding: 10%;
+    }
+}
